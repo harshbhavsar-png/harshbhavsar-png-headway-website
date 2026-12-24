@@ -22,16 +22,15 @@ button:disabled{opacity:.35;cursor:default}
 .skip:focus{top:6px}
 svg{width:1.3em;height:1.3em;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .wrap{width:min(87.5%,1320px);margin-inline:auto}
-h1,h2,h3,.brand{font:700 1em/1.06 Display,GujaratiTitle,Georgia,serif;letter-spacing:-.025em}
+h1,h2,h3{font:700 1em/1.06 Display,GujaratiTitle,Georgia,serif;letter-spacing:-.025em}
 h2{font-size:clamp(40px,3.7vw,60px);margin-bottom:30px}
 h3{font-size:31px}
 p{color:var(--muted)}
 header{background:var(--magenta);color:#fff;position:sticky;top:0;z-index:5;box-shadow:0 1px 0 #81004730}
 .bar,nav,.brand,#language,.btn,.date,.actions,.pager,.field,.tools,.result,.amounts,.legal{display:flex;align-items:center}
 .bar{height:var(--header);white-space:nowrap;gap:clamp(14px,2vw,38px)}
-.brand{font-size:35px;gap:6px;margin-right:auto}
+.brand{margin-right:auto}
 .brand img{object-fit:contain}
-.brand small{display:block;white-space:nowrap;font:700 9px/1.6 Sans,sans-serif;letter-spacing:1.1px;text-transform:uppercase;color:#fff4fb}
 nav{gap:clamp(16px,2vw,34px);font-size:15px;font-weight:700;margin-inline:auto}
 nav a{position:relative;padding-block:12px}
 nav a[aria-current],nav a:hover{color:#fff6cc}
@@ -157,7 +156,7 @@ html[lang=gu] h1 small{font-size:.39em;margin-top:14px}
   .wrap{width:91%}
   .slider{margin-inline:15px}
   nav{gap:14px;font-size:14px}
-  .brand{font-size:30px}.brand small{font-size:8px}.brand img{width:60px}
+  .brand img{width:60px}
   .bar{gap:15px}
   .intro{padding-block:48px}
   .offer{max-width:26em}
@@ -199,7 +198,7 @@ html[lang=gu] h1 small{font-size:.39em;margin-top:14px}
 @media(max-width:690px){
   :root{--header:66px}
   .bar{gap:8px;width:94%}
-  .brand{font-size:26px;gap:2px}.brand img{width:54px;height:52px}.brand small{font-size:7px;letter-spacing:.7px}
+  .brand img{width:54px;height:52px}
   .join{display:none}.mobileJoin{display:block}
   #menu{margin-left:6px}
   .hero{background:linear-gradient(#ffdae9 47%,#ffeff7)}
@@ -231,7 +230,7 @@ html[lang=gu] h1 small{font-size:.39em;margin-top:14px}
   .tools h3{font-size:25px}
 }
 @media(max-width:370px){
-  .intro .btn{font-size:13px;padding:9px 10px}.brand img{width:44px}.brand small{font-size:6px}#language{font-size:13px;gap:4px}#menu{margin:0}
+  .intro .btn{font-size:13px;padding:9px 10px}.brand img{width:44px}#language{font-size:13px;gap:4px}#menu{margin:0}
   .amounts button{padding-inline:8px}
   .date{font-size:13px}
 }
