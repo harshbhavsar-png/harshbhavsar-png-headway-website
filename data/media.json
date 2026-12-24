@@ -1,0 +1,150 @@
+{
+  "prizes": [
+    {
+      "name": "Toyota Fortuner",
+      "edition": "Leader Edition",
+      "src": "https://static.wixstatic.com/media/b9741f_14849f4e8d2248f58c3ad4b8afdb01d9~mv2.jpeg"
+    },
+    {
+      "name": "Mahindra Thar",
+      "edition": "AXT 2WD",
+      "src": "https://static.wixstatic.com/media/b9741f_836ca96147da4e689f3af32f30c70368~mv2.jpeg"
+    },
+    {
+      "name": "Maruti Suzuki Baleno",
+      "edition": "Sigma",
+      "src": "https://static.wixstatic.com/media/b9741f_0c6783d6ea6e49ff8dfc8d3558ae5ca6~mv2.jpeg"
+    },
+    {
+      "name": "Maruti Suzuki Alto",
+      "edition": "K10",
+      "src": "https://static.wixstatic.com/media/b9741f_4889b4904fa64fedbc622d998fb4bac1~mv2.jpeg"
+    },
+    {
+      "name": "Honda Activa",
+      "edition": "Standard",
+      "src": "https://static.wixstatic.com/media/b9741f_9dc364e737304f888eea105f593bdf30~mv2.jpeg"
+    },
+    {
+      "name": "HP Laptop",
+      "edition": "",
+      "src": "https://static.wixstatic.com/media/b9741f_fec560f4aed046c884a97e7ce38ecdb1~mv2.png"
+    },
+    {
+      "name": "LED TV",
+      "edition": "",
+      "src": "https://static.wixstatic.com/media/b9741f_f2381e6808154e93bb6b9c67daca00aa~mv2.png"
+    },
+    {
+      "name": "Refrigerator",
+      "edition": "",
+      "src": "https://static.wixstatic.com/media/b9741f_e620a0679f4a4766ae2cc6925ac9f841~mv2.png"
+    },
+    {
+      "name": "Washing Machine",
+      "edition": "",
+      "src": "https://static.wixstatic.com/media/b9741f_ee7f3655195e4df1bbe0e77ecd130c44~mv2.png"
+    }
+  ],
+  "gujarat": [
+    "https://static.wixstatic.com/media/b9741f_c2561f527b73418c94364ca184dc4317~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_e2e5acc386504be4867afee70edfda83~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_eece4a5bd6c94b4ab161ee0cdc8096c0~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_b2a4d0e4e7b64dc7a1604f3f34948ec9~mv2.jpeg"
+  ],
+  "surat": [
+    "https://static.wixstatic.com/media/b9741f_a8194d80bb4b46aeadc3118074c80825~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_2125db046f2e4bafb10aad1eaca695d3~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_37a04097ed214f14bf51cddddd4637a9~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_52f28bd104f04cf78316bb95444f2f99~mv2.jpeg"
+  ],
+  "news": [
+    "https://static.wixstatic.com/media/b9741f_38037e9eed8f417ea0b96ad862ffb6f8~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_35d9285441794c4fbe9fa56f434b80a9~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_b2667b4a0ae64ea583f1e5fb81f7f942~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_5a52f8be5cc244a6a055c32b73535abc~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_ae77cef85ffc47b9b63f907c15e09a71~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_2aa7d64637a6429fb278c81205a89449~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_5d9de8e1100a4491b060cec606c409a1~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_f0ddc1b55e554d3eaee997631a0e7f44~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_e9a76fbe7f32461d9dd61f9128cd6b92~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_62a0249efe8d4bb092ebd77767a04459~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_b26d1c1e5072468c9bd317293865cff7~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_04dd2d30197f434ebd82b9732e33c7e4~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_1076879d15874d409f391ee29a02d90c~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_ccc2c9f1d2c24fc79148fdef8723838a~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_7d7df1125463403ea06c4fb96c9e74ba~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_365ba167bf6e47bfb75311a8824e6d2d~mv2.jpeg",
+    "https://static.wixstatic.com/media/b9741f_a14469729925429fbdf1cf20ebb1449e~mv2.jpeg"
+  ],
+  "photos": [
+    "https://static.wixstatic.com/media/b9741f_a5fbf926e49141a29647c1c82a8580fa~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_4fabda804b3540dead5f4b6c46c38fc4~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_8a182cdc5e88420581362ee932fcacb6~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_659811a130af403ea8296662db05e7f5~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_e218a3a2e0bf403d89aeac95fc7b996c~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_865f4135a534478ea9d96e395748db87~mv2.webp",
+    "https://static.wixstatic.com/media/b9741f_bd589089103b4068999db1307c818999~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_1a56525cfe7b436e8647a8a515cdbc20~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_d515dd6dc18b4f72bc0299d2ca7da0da~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_7022af5d38274e388c643d3b32f527c0~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_858f2494171b430a93071df249fff962~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_f796edc1411c4cd8bb804bb152eb33e5~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_e065c1b0cd304fe0960fcb32e335cb21~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_ce31f76d746c4daf825486436af15178~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_799dc67931e04d73bc856e299eb59053~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_243c42533f484fa682136a1d72ca10bc~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_21d27aa1e86b4272be3b34ee97c4451c~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_113973afb49d48cd9e2277598144fe3d~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_097ded1a33524607832a9f248c4ad474~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_6cf273ce82e9470783dfce165347b42d~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_35a20947323c4b08b372ee42f1eae9fe~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_41a135e937c34ccf8948b1bf002afaff~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_77f152d27306458e96211323fec314b7~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_a55a2dfbf3884dcd874d4a1e0fc3c235~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_a96c69f3f4414d7b9f04efba60522dfd~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_596caea40e034213ae8eb8e352ba201a~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_99fac29389c84c4f94df4487a8a59c13~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_01c0b0bf5dde49e897397971e1da03d2~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_2c09bf1c53024e089331cdaf99d01810~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_74ae1079fc6b4b9fabec21d8e3b88e64~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_03d7a59781f7466998276e01d9224de2~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_4b9b6a836a89402b88e1a8218e78b58a~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_67619a02c5d04fb0bd4549ddb402b194~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_51e36afa6b9c4450ae39fef481eae9c4~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_38824bc0228a4cb1b552a9be0b366f64~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_fd2d90d7c69f47bdb395edc5759dae29~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_b18fa321f5f94dfdaa6204f2acff02bc~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_ee3b59760c8b4be59f671765ac0c0935~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_448f8df06c3748f6bda8daf98dc212d2~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_269f6ac521654d51958bc2ed3ab139d5~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_24f3d26bcc6f41d1a9ee487559a38b0d~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_8872093e09cc4f5684088ac280c45017~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_03e25a45c47442539b0e120a8e1e902a~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_8019350d1c0046ccaac82adf35131851~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_8969cdb22bda4c2abdc9b51dd830aa7b~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_9a8a1c0ed9a548488ab955d5dfb848b6~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_35ff5d0fe3cf4a6592b1af6da20c939c~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_978870743ca04974aab29e8df2ea9c10~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_c936084469be44e2a7d608aba74d4cf8~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_25961088215c433a9d5e5d30475c342f~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_4799c79905014e17b43371e55d05bd50~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_6e147fbb47fe46eb8a94fa3b5db5c152~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_1121e65836754391a76e7e8b0397e8c9~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_25cc83fbb39b40528faeb4acda6204cb~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_2ee8945fadcb4e0f9815df9a3a651d44~mv2.jpg",
+    "https://static.wixstatic.com/media/b9741f_3b969502a2a646fb8050ada843cf0b5e~mv2.jpg"
+  ],
+  "draw": [
+    "WDLO12YnWbQ",
+    "0yOLa1rNt_I",
+    "dKkjM0DtJrw",
+    "z0oDMgyntcg"
+  ],
+  "videos": [
+    "NtcqCVeW684",
+    "Z7imivxnGz8",
+    "cIDoJnLraHQ",
+    "bxf3NyC5B88"
+  ]
+}
