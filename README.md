@@ -1,15 +1,24 @@
 # Headway Business Solutions LLP
 
-[Open the live one-page website](https://headless-wsuptievohb-harshbhavsar4-140d.wix-site-host.com/) · [Original campaign website](https://www.headway.guru/)
+[Wix Harmony page](https://harshbhavsar4.wixsite.com/suvarna-saubhagya-ut) · [Headless website and full directory](https://headless-wsuptievohb-harshbhavsar4-140d.wix-site-host.com/) · [Original campaign website](https://www.headway.guru/)
 
 Suvarna Saubhagya Utsav – Samruddhi Mahotsav  
 સુવર્ણ સૌભાગ્ય ઉત્સવ – સમૃદ્ધિ મહોત્સવ
 
 Shoppers can find participating jewellers in Gujarat, estimate free Lucky Coupons, browse prizes and check event information in English or Gujarati. Showroom owners can reach Headway’s member registration portal from the same page.
 
-## Magenta edition
+## Editing the Harmony page
 
-The current version uses Headway’s magenta `#DE027E`, purple `#47017D` and pale pink `#FFF1FF`. Edit the shared colours under `:root` at the top of [style.css](style.css). The same magenta jewellery portrait appears in the hero and in social sharing metadata. The coupon calculator highlights a matching preset, and **Clear filters** resets both the search field and city selection.
+Open **Suvarna Saubhagya Utsav | Harmony** in Wix to edit the Home page. This repository holds the source for the headless edition and shared campaign materials. The native Harmony layout is saved and published in Wix. The two versions have separate release histories.
+
+- Keep the campaign logo alone at the left of the header. Use the [wide jewellery portrait](hero.webp) across the hero, with the title on its blush left side. Keep campaign text and links editable.
+- For the four featured vehicles, use the first four records in [media.json](data/media.json). Place each model name and edition below its image. When replacing a photograph, check the full car remains visible on mobile.
+- The Wix CMS collection **Jewellers** and [the JSON directory](data/jewellers.json) are separate copies. Match the CMS field `title` to JSON `name`. The fields `city`, `phone` and `address` have the same names in both copies. Update both when details change. Keep contact numbers as strings.
+- Test the header, prize and jeweller shortcuts, membership link and contact details in both desktop and mobile previews. After publishing through the editor, open the public link and check the changes there too.
+
+## Headless magenta edition
+
+The headless version uses Headway’s magenta `#DE027E`, purple `#47017D` and pale pink `#FFF1FF`. Edit the shared colours under `:root` at the top of [style.css](style.css). The same magenta jewellery portrait appears in the hero and in social sharing metadata. The coupon calculator highlights a matching preset, and **Clear filters** resets both the search field and city selection.
 
 [Browse the previous burgundy edition](https://github.com/harshbhavsar-png/harshbhavsar-png-headway-website/tree/3348fdf9699ea00332d3fcc66da1d964db02739b) for comparison or recovery.
 
@@ -58,7 +67,7 @@ Edit the local JSON snapshot when membership changes. Keep the phone as a ten-di
 - [Declaration](https://www.headway.guru/declaration), [terms](https://www.headway.guru/terms-and-conditions) and [privacy policy](https://www.headway.guru/privacy-policy) open the authoritative documents.
 - Images are served by Wix Media. Keep the logo, gallery and prize images in the Wix account. The portrait also has a backup here. Video embeds are loaded only when a visitor selects an album.
 
-## Publishing and review
+## Publishing and reviewing the headless site
 
 The public review URL is separate from the existing domain. Search indexing is disabled through the robots tag for this review copy. GitHub stores the source. A commit alone does not publish it to Wix. Upload the root HTML, CSS, JavaScript, SVG files and both the `data` and `fonts` directories to the same Wix site for a complete static release. The README and backup portrait do not need to be uploaded. If the production domain moves, migrate or preserve the official links above and review the robots tag.
 
