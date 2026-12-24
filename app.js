@@ -20,11 +20,14 @@ document.addEventListener('click', e => { if (!menu.contains(e.target)) toggle(f
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && nav.classList.contains('open')) { toggle(false); menu.focus(); }
 });
-const links = all('nav a');
+const links = all('nav a:not(.mobileJoin)');
 function highlight() {
   const current = links.filter(a => $(a.hash).getBoundingClientRect().top <= 130).pop();
   const bottom = scrollY + innerHeight >= document.documentElement.scrollHeight - 3;
-  for (const a of links) a.classList.toggle('active', a === (bottom ? links.at(-1) : current));
+  const active = bottom ? links.at(-1) : current;
+  if (active?.hasAttribute('aria-current')) return;
+  nav.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  active?.setAttribute('aria-current', 'location');
 }
 addEventListener('scroll', highlight, {passive:true});
 $('#language').onclick = () => {
@@ -45,18 +48,20 @@ function calculate() {
   const input = digits(amount.value.trim());
   const value = Number(input.replace(/[₹,\s]/g,''));
   const count = Math.floor(value / 10000);
+  for (const b of all('.amounts button')) b.setAttribute('aria-pressed', b.textContent === '₹' + money(value));
   $('#count').textContent = /^[₹\d,\s]*$/.test(input)
     ? say(money(count) + ' free Lucky Coupon' + (count === 1 ? '' : 's'), money(count) + ' લકી કૂપન મફત')
     : say('Enter a whole rupee amount', 'રકમ પૂરા રૂપિયામાં લખો');
 }
 amount.oninput = calculate;
+calculate();
 all('.amounts button').forEach(b => b.onclick = () => { amount.value = b.textContent.slice(1); calculate(); });
 
 // Swipe or use the arrows to browse the prize catalogue
 const strip = $('#prizeList');
 media.then(({prizes}) => {
   prizes.forEach(({name, edition, src}, i) => {
-    const tag = i === 0 ? '<span class="ribbon" data-gu="બમ્પર ઇનામ">Bumper Prize</span>' : '';
+    const tag = i === 0 ? `<span class="ribbon" data-en="Bumper Prize" data-gu="બમ્પર ઇનામ">${say('Bumper Prize','બમ્પર ઇનામ')}</span>` : '';
     strip.insertAdjacentHTML('beforeend', `<article class="prize">${tag}<img src="${src}" alt="" loading="lazy"><h3>${name}</h3><small>${edition}</small></article>`);
   });
 });
@@ -79,13 +84,14 @@ function renderShops() {
   const words = digits(query.value).toLowerCase().trim().split(/\s+/);
   const matches = stores.filter(s => (!city.value || city.value === s.city) && words.every(w => s.search.includes(w)));
   const start = page * size, pages = Math.ceil(matches.length / size);
+  $('#reset').hidden = !city.value && !query.value;
   $('#status').textContent = matches.length
     ? say(`${matches.length} member jeweller${matches.length===1?'':'s'}`, `${matches.length} સભ્ય જ્વેલર્સ`)
     : say('No matches. Try another area or select all cities.', 'બીજો વિસ્તાર શોધો અથવા તમામ શહેરો પસંદ કરો.');
   $('#shops').innerHTML = matches.slice(start, start + size).map(({name,city,phone,address}) => {
     const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(name + ', ' + address);
     const directions = address ? `<a href="${map}" target="_blank" rel="noopener">${say('Directions','દિશા જુઓ')}${svg('open')}</a>` : '';
-    return `<article><small>${say(city,cityNames[city])}</small><h3>${esc(name)}</h3>
+    return `<article><small>${svg('pin')}${say(city,cityNames[city])}</small><h3>${esc(name)}</h3>
       <p>${esc(address) || say('Call for the showroom address.', 'સરનામા માટે ફોન કરો.')}</p>
       <div class="actions"><a href="tel:+91${phone}">${svg('phone')}${phone}</a>${directions}</div></article>`;
   }).join('');
@@ -103,6 +109,12 @@ data('jewellers').then(rows => {
     city.add(option);
   }
   query.oninput = city.onchange = () => { page = 0; renderShops(); };
+  $('#reset').onclick = () => {
+    query.value = city.value = '';
+    page = 0;
+    renderShops();
+    query.focus({preventScroll:true});
+  };
   renderShops();
 }).catch(() => { $('#status').innerHTML = '<a class="link" href="https://www.headway.guru/members-2026">Open the member directory ↗</a>'; });
 arrows('#jewellers', step => { page += step; renderShops(); $('#jewellers').scrollIntoView(); });

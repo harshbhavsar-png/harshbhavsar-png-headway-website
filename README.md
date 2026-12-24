@@ -7,6 +7,12 @@ Suvarna Saubhagya Utsav – Samruddhi Mahotsav
 
 Shoppers can find participating jewellers in Gujarat, estimate free Lucky Coupons, browse prizes and check event information in English or Gujarati. Showroom owners can reach Headway’s member registration portal from the same page.
 
+## Magenta edition
+
+The current version uses Headway’s magenta `#DE027E`, purple `#47017D` and pale pink `#FFF1FF`. Edit the shared colours under `:root` at the top of [style.css](style.css). The same magenta jewellery portrait appears in the hero and in social sharing metadata. The coupon calculator highlights a matching preset, and **Clear filters** resets both the search field and city selection.
+
+[Browse the previous burgundy edition](https://github.com/harshbhavsar-png/harshbhavsar-png-headway-website/tree/3348fdf9699ea00332d3fcc66da1d964db02739b) for comparison or recovery.
+
 ## Run locally
 
 From the repository root, run `python3 -m http.server 8000` or `py -m http.server 8000` on Windows. Visit [localhost](http://localhost:8000/). A local HTTP server lets the browser read the JSON files and SVG icons. No framework, build step, package manager, API key or database is required. Images and video playback require internet access.
@@ -20,7 +26,7 @@ From the repository root, run `python3 -m http.server 8000` or `py -m http.serve
 | [app.js](app.js) | Language switch, coupon calculation, city names, shop filtering, pagination, media viewer and sharing |
 | [data/jewellers.json](data/jewellers.json) | 356 published business listings across 12 city filters. Each entry has a name, city, phone and address |
 | [data/media.json](data/media.json) | 9 prize images, 2 four-page brochures, 17 press images, 56 event photos, 4 distinct draw video IDs and 4 earlier highlights |
-| [hero.webp](hero.webp) | Optimised copy of the original AI-generated jewellery campaign portrait for reuse |
+| [hero.webp](hero.webp) | Optimised copy of the AI-generated pink jewellery campaign portrait for reuse |
 | [icons.svg](icons.svg) and [ornament.svg](ornament.svg) | Local navigation icons and decorative marks |
 | [fonts](fonts/) | Latin and Gujarati font subsets and accompanying open font licences |
 
