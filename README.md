@@ -12,7 +12,11 @@ Shoppers can find participating jewellers in Gujarat, estimate free Lucky Coupon
 Open **Suvarna Saubhagya Utsav | Harmony** in Wix to edit the Home page. This repository holds the source for the headless edition and shared campaign materials. The native Harmony layout is saved and published in Wix. The two versions have separate release histories.
 
 - Keep the campaign logo alone at the left of the header. Use the [wide jewellery portrait](hero.webp) across the hero, with the title on its blush left side. Keep campaign text and links editable.
-- For the four featured vehicles, use the first four records in [media.json](data/media.json). Place each model name and edition below its image. When replacing a photograph, check the full car remains visible on mobile.
+- Use the [Fortuner panorama](harmony/fortuner.webp) at the top of Grand Prizes. Keep the title and Leader Edition text editable on the left. On mobile, check the whole car is visible. Keep the three other models and variants aligned with the [prize records](data/media.json).
+- The How It Works examples are static. Check that ₹10,000, ₹50,000 and ₹1,00,000 show 1, 5 and 10 coupons respectively. Keep the rule about whole ₹10,000 increments and the chance to win.
+- The three featured shops on Home have separate address and phone links. When changing a listing, update the displayed text and both link destinations. The search button opens the [full directory](https://headless-wsuptievohb-harshbhavsar4-140d.wix-site-host.com/#jewellers).
+- The [gold bangle panorama](harmony/bangles.webp) is the background for the jeweller registration invitation. Keep the link to the existing registration service.
+- Both panoramas are AI-generated campaign illustrations. The [Fortuner original](https://static.wixstatic.com/media/b9741f_66284baacd7f40588993a053fc606bb3~mv2.png) and [bangle original](https://static.wixstatic.com/media/b9741f_16ac88eb5e034b22a01dad1b187679aa~mv2.png) are hosted on Wix. The WebP backups in this repository contain no baked-in text.
 - The Wix CMS collection **Jewellers** and [the JSON directory](data/jewellers.json) are separate copies. Match the CMS field `title` to JSON `name`. The fields `city`, `phone` and `address` have the same names in both copies. Update both when details change. Keep contact numbers as strings.
 - Test the header, prize and jeweller shortcuts, membership link and contact details in both desktop and mobile previews. After publishing through the editor, open the public link and check the changes there too.
 
